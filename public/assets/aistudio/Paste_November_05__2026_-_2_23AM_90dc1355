@@ -1,0 +1,1059 @@
+Granoo - AI-Powered Agriculture
+Gemini
+Gemini 3.8 Flash
+Ran for 3m 6s
+
+Action history
+Here are key actions taken for the app:
+
+Edited 4 files
+metadata.json
+index.html
+src/index.css
+src/App.tsx
+Built
+I have implemented the exact website design matching your reference image down to every element, layout, typography, and color:
+
+Exact Top Navigation: The Granoo brand lockup with the stylized organic leaf/sprout mark, clean navigation links (Home, Products & Solutions, Impact, Resources, Contact), and the deep emerald Portal button.
+
+Hero Left Section: The frosted AI-Powered Agriculture badge, the bold headline "Bringing Innovation to Your Farming Journey.", the exact subtitle copy, and the primary Get Started > action button.
+
+Hero Right Section: The carousel arrow controls (‹ ›) and the frosted glass Our Mission card with the white bullet indicator, exact mission description, and Learn More > link.
+
+Interactive Capabilities:
+
+Carousel navigation that transitions between Our Mission, Our Vision, and Our Impact.
+
+A functional Farm Portal modal with live agronomy telemetry indicators (Soil Moisture, Crop Stress Index, Yield Forecast, Zone Irrigation).
+
+An interactive Get Started onboarding flow for operation profiling.
+
+Modals for Products & Solutions, Impact, Resources, and Contact.
+
+Checkpoint
+PROJECT: COMPLETE AGROTECH WEBSITE STRUCTURE AND FUNCTIONALITY UPGRADE.
+
+PRIMARY INSTRUCTION:
+
+I already have an existing Agrotech website design. I want you to upgrade the existing website by implementing the complete website structure, sectional content organisation, scrolling image arrangements, internal pages, navigation features and institutional functionalities inspired by the Bank of Industry Nigeria website.
+
+I have supplied:
+
+My existing Agrotech hero design image.
+
+Bank of Industry website video.
+
+Floating live-chat widget screenshot.
+
+Floating language-selector screenshot.
+
+STUDY ALL THESE REFERENCES CAREFULLY.
+
+IMPORTANT DESIGN RULE:
+
+There are TWO different design references.
+
+REFERENCE A — AGROTECH VISUAL DESIGN:
+
+This is my actual website design identity.
+
+Preserve:
+
+Dark agricultural landscape hero.
+
+Full-width farm background.
+
+Transparent navigation.
+
+Agrotech logo.
+
+White typography.
+
+Green and teal buttons.
+
+Floating glassmorphism mission card.
+
+Premium agricultural photographs.
+
+Existing font style.
+
+Existing colour identity.
+
+Do not replace this design.
+
+REFERENCE B — BANK OF INDUSTRY WEBSITE:
+
+Use this reference ONLY for:
+
+Homepage section organisation.
+
+Number and arrangement of sections.
+
+Information presentation.
+
+Scrolling image galleries.
+
+Horizontal image sliders.
+
+Content cards.
+
+Promotional information sections.
+
+Leadership presentation.
+
+Thematic areas.
+
+Products and solutions.
+
+Statistics and impact sections.
+
+Investment and financing information.
+
+News and events.
+
+Reports and publications.
+
+Internal pages.
+
+Footer organisation.
+
+Navigation structure.
+
+Institutional website functionality.
+
+Do not copy BOI's logo, branding, colours, photographs or visual identity.
+
+The result must look like my existing Agrotech website with the complete content structure and functionality of a major agricultural institution.
+
+==================================================
+PART 1: COMPLETE HOMEPAGE STRUCTURE
+
+Create the homepage with the following sections.
+
+SECTION 1: EXISTING AGROTECH HERO
+
+Preserve my existing hero design exactly.
+
+Maintain the agricultural background image, headline positioning, floating mission card, navigation and CTA buttons.
+
+Do not redesign it.
+
+SECTION 2: ABOUT AGROTECH
+
+Create an institutional introduction section.
+
+Include:
+
+Organisation overview.
+
+Who We Are.
+
+Our Mission.
+
+Our Vision.
+
+Our Objectives.
+
+Our Commitment to Agricultural Development.
+
+Use a professional image-and-text arrangement.
+
+SECTION 3: AGRICULTURAL IMAGE SHOWCASE
+
+Create an attractive horizontal scrolling image gallery.
+
+Use large agricultural photographs showing:
+
+Mechanised farming.
+
+Crop cultivation.
+
+Harvesting.
+
+Greenhouse farming.
+
+Irrigation.
+
+Poultry.
+
+Fisheries.
+
+Agro-processing.
+
+Images should move smoothly horizontally.
+
+Include navigation arrows and optional automatic movement.
+
+SECTION 4: DIGITAL AGRICULTURE PLATFORM
+
+Create a prominent promotional section inspired by BOI's digital platform presentation.
+
+Display a laptop, desktop and smartphone showing the Agrotech digital platform.
+
+Include:
+
+Farmer registration.
+
+Agricultural applications.
+
+Agricultural resources.
+
+Investment opportunities.
+
+Digital farming services.
+
+Add an Access Portal button.
+
+SECTION 5: LEADERSHIP AND MANAGEMENT
+
+Create a professional leadership presentation.
+
+Include:
+
+Executive leadership.
+
+Board of Directors.
+
+Management Team.
+
+Names.
+
+Photographs.
+
+Positions.
+
+Biographies.
+
+Use professional profile cards and a Read More function.
+
+SECTION 6: OUR IMPACT
+
+Create an agricultural impact section with animated statistics.
+
+Display:
+
+Farmers supported.
+
+Agricultural projects.
+
+Hectares cultivated.
+
+Communities reached.
+
+Jobs created.
+
+Agricultural partnerships.
+
+All statistics must be editable from the admin dashboard.
+
+SECTION 7: WHO WE SERVE
+
+Create attractive horizontal image cards for:
+
+Smallholder farmers.
+
+Commercial farmers.
+
+Agricultural cooperatives.
+
+Agribusiness companies.
+
+Agricultural investors.
+
+Farming communities.
+
+Agricultural entrepreneurs.
+
+SECTION 8: OUR THEMATIC AREAS
+
+Create large agricultural image cards.
+
+Categories:
+
+Crop Production.
+
+Livestock Development.
+
+Fisheries and Aquaculture.
+
+Agricultural Mechanisation.
+
+Irrigation and Water Management.
+
+Agro-processing.
+
+Agricultural Technology.
+
+Agricultural Research and Innovation.
+
+Each card must have a photograph, heading, description and clickable button.
+
+SECTION 9: PRODUCTS AND SOLUTIONS
+
+Create a professional image-slider section.
+
+Showcase agricultural products, equipment and solutions.
+
+Each item must have:
+
+Image.
+
+Product name.
+
+Short description.
+
+Category.
+
+Learn More button.
+
+SECTION 10: AGRICULTURAL PROGRAMMES
+
+Create programme cards inspired by the reference website's programme and initiative sections.
+
+Include:
+
+Farmer empowerment.
+
+Agricultural training.
+
+Agricultural development.
+
+Modern farming initiatives.
+
+Food security programmes.
+
+Agricultural innovation.
+
+SECTION 11: INVESTMENT OPPORTUNITIES
+
+Create a detailed investment section.
+
+Include:
+
+Agricultural investment.
+
+Agribusiness opportunities.
+
+Farm expansion.
+
+Agricultural partnerships.
+
+Equipment investment.
+
+Agricultural financing programmes.
+
+SECTION 12: INVESTOR RELATIONS
+
+Create a dedicated institutional information section.
+
+Include relevant investment information, partnership documents, disclosures and investment enquiries.
+
+SECTION 13: FINANCIAL INFORMATION
+
+Create a structured area for relevant financial publications and institutional disclosures.
+
+Include downloadable reports where available.
+
+SECTION 14: PUBLICATIONS AND REPORTS
+
+Create downloadable document cards.
+
+Include:
+
+Annual reports.
+
+Agricultural research.
+
+Development reports.
+
+Farming guidelines.
+
+Policy documents.
+
+Publications.
+
+Brochures.
+
+Allow visitors to view and download PDF documents.
+
+SECTION 15: LATEST NEWS
+
+Recreate the professional news-card arrangement seen in the BOI reference.
+
+Include:
+
+Featured news.
+
+Latest updates.
+
+Agricultural developments.
+
+Partnerships.
+
+Project announcements.
+
+Farmer success stories.
+
+Use image cards with publication dates, headings, descriptions and Read More buttons.
+
+SECTION 16: EVENTS AND ACTIVITIES
+
+Display:
+
+Upcoming events.
+
+Agricultural exhibitions.
+
+Farmer training.
+
+Conferences.
+
+Workshops.
+
+Past events.
+
+Include dates, venues, photographs and event details.
+
+SECTION 17: SUCCESS STORIES
+
+Create a large photographic success-story section.
+
+Showcase farmers, agricultural businesses, projects and communities.
+
+Use professional image-and-text layouts.
+
+SECTION 18: PARTNERS AND STAKEHOLDERS
+
+Create a horizontal partner-logo slider.
+
+Include government institutions, agricultural organisations, research institutions, financial institutions and development partners.
+
+SECTION 19: NEWSLETTER
+
+Create a subscription section.
+
+Include an email input, Subscribe button and successful subscription feedback.
+
+SECTION 20: COMPLETE FOOTER
+
+Include:
+
+About Agrotech.
+
+Products and Solutions.
+
+Agricultural Sectors.
+
+Investment.
+
+Resources.
+
+News.
+
+Events.
+
+Contact.
+
+Social media.
+
+Privacy Policy.
+
+Terms and Conditions.
+
+Copyright.
+
+==================================================
+PART 2: SCROLLING IMAGES AND SECTION INTERACTIONS
+
+This is extremely important.
+
+Study the Bank of Industry video and recreate its image presentation and scrolling behaviour.
+
+Implement:
+
+Horizontal scrolling agricultural image galleries.
+
+Automatic image carousels.
+
+Left and right slider navigation arrows.
+
+Featured image banners.
+
+Image-and-text split sections.
+
+Multi-column image cards.
+
+Featured promotional banners.
+
+Scroll-triggered animations.
+
+Smooth image transitions.
+
+Hover image effects.
+
+Image overlays.
+
+Responsive image grids.
+
+Featured news sliders.
+
+Partner-logo scrolling.
+
+Agricultural project galleries.
+
+Use different image arrangements throughout the homepage.
+
+Do not make every section look identical.
+
+Some sections should use large full-width photographs, some should use horizontal sliders, some should use image cards and others should use split image-and-text layouts.
+
+Implement the same professional content flow and visual variety demonstrated in the BOI video while maintaining Agrotech branding.
+
+==================================================
+PART 3: COMPLETE INTERNAL PAGES
+
+Create separate, fully functional pages.
+
+ABOUT:
+
+About Us.
+
+Our History.
+
+Mission and Vision.
+
+Leadership.
+
+Board of Directors.
+
+Management Team.
+
+Partners.
+
+PRODUCTS AND SOLUTIONS:
+
+Crop Production.
+
+Livestock.
+
+Poultry.
+
+Fisheries.
+
+Mechanisation.
+
+Irrigation.
+
+Greenhouse Farming.
+
+Agro-processing.
+
+Agricultural Storage.
+
+Agricultural Technology.
+
+Agricultural Inputs.
+
+Farm Consultancy.
+
+IMPACT:
+
+Our Impact.
+
+Who We Serve.
+
+Key Stakeholders.
+
+Farmer Empowerment.
+
+Agricultural Development.
+
+Projects.
+
+Success Stories.
+
+INVESTMENT:
+
+Investment Opportunities.
+
+Investor Relations.
+
+Agricultural Financing.
+
+Partnerships.
+
+Financial Information.
+
+Investment Enquiries.
+
+RESOURCES:
+
+Publications.
+
+Annual Reports.
+
+Research Reports.
+
+Farming Guidelines.
+
+News.
+
+News Details.
+
+Events.
+
+Event Details.
+
+Gallery.
+
+FAQs.
+
+PORTAL:
+
+Farmer Registration.
+
+Farmer Login.
+
+Farmer Dashboard.
+
+Investment Applications.
+
+Agricultural Applications.
+
+Application Tracking.
+
+Document Submission.
+
+Every page must have:
+
+Its own page introduction.
+
+Appropriate agricultural photographs.
+
+Relevant headings.
+
+Detailed information.
+
+Related content.
+
+Functional buttons.
+
+Breadcrumb navigation.
+
+Consistent Agrotech header and footer.
+
+Do not create empty pages.
+
+==================================================
+PART 4: FIXED BOTTOM-LEFT LANGUAGE BUTTON
+
+Recreate the language selector from my supplied screenshot.
+
+Position it permanently at the bottom-left corner.
+
+Appearance:
+
+Small rounded floating button.
+
+Globe or language icon.
+
+Selected language abbreviation.
+
+Dropdown arrow.
+
+Premium Agrotech green styling.
+
+When clicked, show a vertically arranged language menu.
+
+Languages:
+English.
+Spanish.
+Brazilian Portuguese.
+Portuguese.
+French.
+
+Include country flags and language abbreviations.
+
+When selected, translate actual website content.
+
+Preserve the selected language when navigating between pages.
+
+==================================================
+PART 5: FIXED BOTTOM-RIGHT LIVE CHAT BUTTON
+
+Recreate the exact live-chat arrangement from my supplied screenshot.
+
+Position it permanently at the bottom-right corner.
+
+DEFAULT:
+
+Circular green floating button.
+
+White chat icon.
+
+Soft shadow.
+
+WHEN CLICKED:
+
+Open a floating chat panel.
+
+HEADER:
+Agrotech logo.
+Team.
+Online indicator.
+Close button.
+
+WELCOME MESSAGE:
+
+"Hi there, please let us know how we can help you!"
+
+MESSAGE INPUT:
+Type a message...
+
+Include a paper-plane send icon.
+
+Add a separate large green button underneath:
+
+Chat on WhatsApp.
+
+WhatsApp number:
+07044095544.
+
+Automatically prepare this introductory message:
+
+"Hello Agrotech, I visited your website and would like to make an enquiry. Please assist me."
+
+FUNCTIONALITY:
+
+Send and receive messages.
+
+Save conversations.
+
+Notify the administrator.
+
+Allow administrators to respond.
+
+Display message timestamps.
+
+Show online/offline status.
+
+Preserve chat history where appropriate.
+
+Both floating widgets must remain visible throughout the website.
+
+On mobile, ensure they do not obstruct important content.
+
+==================================================
+PART 6: COMPLETE ADMIN DASHBOARD
+
+Build a comprehensive CMS and administration system.
+
+Include:
+
+Dashboard Overview.
+
+Homepage Management.
+
+Hero Slider.
+
+About Management.
+
+Leadership Management.
+
+Services Management.
+
+Products Management.
+
+Agricultural Sectors.
+
+Impact Statistics.
+
+Programmes.
+
+Projects.
+
+Investment Management.
+
+Investor Relations.
+
+Financial Publications.
+
+News Management.
+
+Events Management.
+
+Reports and Documents.
+
+Gallery Management.
+
+Partners.
+
+Testimonials.
+
+Farmer Registration.
+
+Applications.
+
+Contact Messages.
+
+Live Chat.
+
+Newsletter Subscribers.
+
+Language Management.
+
+Translation Management.
+
+SEO.
+
+User Roles.
+
+Website Settings.
+
+Activity Logs.
+
+Backup and Restore.
+
+Every content section must be manageable from the dashboard.
+
+Allow administrators to upload photographs, videos, PDFs and documents.
+
+Use working CRUD operations and database persistence.
+
+==================================================
+PART 7: TECHNICAL AND FUNCTIONAL REQUIREMENTS
+
+Preserve my existing technology stack and backend connections.
+
+Do not disconnect or delete existing databases.
+
+Implement:
+
+Responsive design.
+
+Secure authentication.
+
+Database persistence.
+
+Media storage.
+
+Functional forms.
+
+Working search.
+
+Functional navigation.
+
+SEO.
+
+Form validation.
+
+Error handling.
+
+Role-based permissions.
+
+Optimised images.
+
+Smooth animations.
+
+Ensure every page and section works.
+
+All content uploaded through the admin panel must appear on the public website.
+
+==================================================
+FINAL INSTRUCTIONS
+
+Before making changes, inspect my existing Agrotech website and its current implementation.
+
+Do not rebuild the website from scratch.
+
+Do not delete existing working features.
+
+Do not change my existing Agrotech hero design.
+
+Use my Agrotech design image for the visual identity.
+
+Use the Bank of Industry video for the website structure, content organisation, section arrangements, scrolling image presentation, internal pages and functionality.
+
+Use the latest two screenshots for the exact floating language and messaging buttons.
+
+Do not omit any section or requested page.
+
+Implement the entire upgrade in the existing project.
+
+The final result must be a premium, complete agricultural institutional website with a comprehensive content structure, professional image galleries, fully functional internal pages, digital farmer portal and complete administrative dashboard.
+
+Gemini 3.8 Flash
+Ran for 10m 32s
+
+Action history
+Here are key actions taken for the app:
+
+Edited 18 files
+src/types/index.ts
+src/data/initialData.ts
+src/context/AppContext.tsx
+src/components/Header.tsx
+src/components/Hero.tsx
+src/components/LanguageSelector.tsx
+src/components/LiveChatWidget.tsx
+src/components/DocumentModal.tsx
+src/components/LeaderModal.tsx
+src/components/HomeSections.tsx
+src/pages/AboutPage.tsx
+src/pages/ProductsPage.tsx
+src/pages/ImpactPage.tsx
+src/pages/InvestmentPage.tsx
+src/pages/ResourcesPage.tsx
+src/pages/PortalPage.tsx
+src/pages/AdminPage.tsx
+src/App.tsx
+Built
+The Agrotech Website Structure and Functionality Upgrade inspired by the Bank of Industry institutional architecture has been built, preserving the Agrotech visual identity from Reference A while implementing the institutional content organisation, scrolling image arrangements, internal pages, and interactive features from Reference B.
+
+What Was Built & Upgraded
+1. Preservation of Reference A (Agrotech Visual Identity)
+Hero Section (Section 1): The dark agricultural furrowed landscape, white typography, frosted glass AI-Powered Agriculture badge, Bringing Innovation to Your Farming Journey headline, Get Started > button, and the floating glassmorphic Our Mission card with slide carousel controls (< >) remain intact.
+
+Visual Design Identity: Transparent navigation, dark atmospheric earth tones, emerald teal buttons (#1a5b4f), and typography remain uniform across the entire platform.
+
+2. Complete 20-Section Homepage Structure (Reference B)
+Section 1: Existing Agrotech Hero: Preserved.
+
+Section 2: About Agrotech: Institutional overview with Who We Are, Our Strategic Objectives, and Commitment to Agricultural Development.
+
+Section 3: Agricultural Image Showcase: High-impact horizontal scrolling gallery showing mechanised harvesting, greenhouse cultivation, agro-processing, and soil telemetry with left/right slider arrows.
+
+Section 4: Digital Agriculture Platform: Multi-device mockup presentation (laptop, tablet, smartphone) demonstrating farmer registration, telemetry, and the Access Portal pathway.
+
+Section 5: Leadership & Management: Directory for Executive Leadership, Board of Directors, and Management with interactive Read Bio modals.
+
+Section 6: Our Impact: Dynamic statistics (124,500+ Farmers Supported, 480,000 Ha Cultivated, 860 Agro Projects Funded, 94,200+ Direct Jobs Created) tied directly to the Admin CMS.
+
+Section 7: Who We Serve: Multi-column cards for Smallholders, Commercial Producers, Agri-Cooperatives, Agribusiness Companies, and Investors.
+
+Section 8: Our Thematic Areas: 8 large photographic cards (Crop Production, Livestock, Fisheries/Aquaculture, Mechanisation, Irrigation, Agro-processing, AgriTech, Research & Innovation).
+
+Section 9: Products & Solutions: Horizontal equipment slider with categories, specs, and quotation requests.
+
+Section 10: Agricultural Programmes: Structured national initiatives (Farmer Empowerment, Food Security, Solar Irrigation).
+
+Section 11: Investment Opportunities: Active facilities (Debt Notes, Green Bonds, Fleet Expansion).
+
+Section 12: Investor Relations: Institutional enquiry desk and partnership disclosures.
+
+Section 13: Financial Information: Balance sheet highlights, active portfolio size ($384.5M), and NPL ratio (1.84%).
+
+Section 14: Publications & Reports: Downloadable document cards with an in-app PDF reader and file download simulation.
+
+Section 15: Latest News: Featured news cards, media bulletins, and press updates.
+
+Section 16: Events & Activities: Upcoming agricultural exhibitions, summits, and farmer workshops with seat reservation.
+
+Section 17: Success Stories: Documented farmer case studies with before-and-after yield metrics.
+
+Section 18: Partners & Stakeholders: Strategic alliance badges (Bank of Industry, Central Bank Agri-Credit, AfDB, FAO, IITA, IFAD).
+
+Section 19: Newsletter Subscription: Email capture with instant confirmation.
+
+Section 20: Complete Institutional Footer: Comprehensive multi-column navigation, corporate contact details, social links, and ISO certifications.
+
+3. Complete Internal Pages (Part 3)
+About (/about): Institutional mandate, history, mission, vision, values, and full leadership directory.
+
+Products & Solutions (/products): Filterable agricultural catalog covering all 12 requested categories with live search.
+
+Impact (/impact): Audited statistics, SDG alignments (SDGs 2, 6, 8, 13), and in-depth farmer case studies.
+
+Investment (/investment): Active capital placements plus an Interactive Agri-Credit & Lease Repayment Estimator (calculating monthly installments based on amount and term).
+
+Resources (/resources): Filterable tabs for Publications, News Bulletins, Events, and Institutional FAQs.
+
+Portal (/portal): Full digital platform featuring:
+
+Live Farm Telemetry Dashboard (Soil Moisture, NDVI Vegetation Index, Crop Stress, Irrigation Dispatch).
+
+Financing & Equipment Application Form with document upload simulation.
+
+Application Tracker with milestone timeline progress (Submitted → Satellite NDVI → Agronomy Audit → Disbursement).
+
+New Farm Registration.
+
+4. Fixed Bottom-Left Floating Language Selector (Part 4)
+Permanently anchored at bottom-6 left-6.
+
+Globe icon, active language abbreviation (e.g., EN), dropdown chevron, and emerald styling.
+
+Vertical popup supporting English (EN 🇬🇧), Spanish (ES 🇪🇸), Brazilian Portuguese (PT-BR 🇧🇷), Portuguese (PT 🇵🇹), and French (FR 🇫🇷).
+
+Translates public site text and persists across page navigation.
+
+5. Fixed Bottom-Right Floating Live Chat & WhatsApp Widget (Part 5)
+Permanently anchored at bottom-6 right-6.
+
+Circular green floating button with pulse notification dot.
+
+Floating chat window with official Agrotech header, online status indicator, welcome message, and message input.
+
+Chat on WhatsApp button linked directly to 07044095544 with pre-filled message:
+"Hello Agrotech, I visited your website and would like to make an enquiry. Please assist me."
+
+In-app chat messages sync in real time with the Admin CMS Live Chat console.
+
+6. Complete Admin Dashboard / CMS (Part 6)
+Accessible via the Admin CMS button in the header and footer.
+
+Overview: High-level KPI counters.
+
+Impact Statistics Editor: Edit numbers inline and save; updates public homepage Section 6 and Impact page instantly.
+
+Farmer Applications Queue: Review, filter, approve, and update underwriting statuses.
+
+Live Chat Desk: Read customer inquiries and respond directly from the admin panel.
+
+News Publisher & Reports Repository: Publish articles and upload institutional PDF documents.
+
+Newsletter Subscribers: View and export subscriber lists.
+
+Checkpoint
+I want you to use this images for all the sections except the hero section. from the other sections after the hero check all the images and insert them to the areas of them fitting it dont change anything let it fit it down to the footer and everything in the website use this images on it even whre we have the ceo let it be they and as well all other pages as well.
+principles let the informations be for agrotech okay not the informations in the images but use all other content colours features font everything except the purpose it should be for agrotech
+<a href="https://ibb.co/vC2rkcCQ"><img src="https://i.ibb.co/wZDb4dZw/section-006s.jpg" alt="section 006s" border="0"></a>
+<a href="https://ibb.co/NgMm8wXR"><img src="https://i.ibb.co/WNLPbSQC/section-009s.jpg" alt="section 009s" border="0"></a>
+<a href="https://ibb.co/pjC68XDf"><img src="https://i.ibb.co/RTLGmHn3/section-012s.jpg" alt="section 012s" border="0"></a>
+<a href="https://ibb.co/4ZxyfMmD"><img src="https://i.ibb.co/MDLThp2j/section-015s.jpg" alt="section 015s" border="0"></a>
+<a href="https://ibb.co/wFxDWCTW"><img src="https://i.ibb.co/NdHwjpXj/section-018s.jpg" alt="section 018s" border="0"></a>
+<a href="https://ibb.co/fzbjTQYM"><img src="https://i.ibb.co/dwS8H70B/section-021s.jpg" alt="section 021s" border="0"></a>
+<a href="https://ibb.co/ym06Px0z"><img src="https://i.ibb.co/351pdP1x/section-024s.jpg" alt="section 024s" border="0"></a>
+<a href="https://ibb.co/nNqRNKcj"><img src="https://i.ibb.co/ksVMsP8X/section-027s.jpg" alt="section 027s" border="0"></a>
+<a href="https://ibb.co/JwXwvMsg"><img src="https://i.ibb.co/B585ySCF/section-030s.jpg" alt="section 030s" border="0"></a>
+<a href="https://ibb.co/27gRJrYD"><img src="https://i.ibb.co/LznBKyhL/section-036s.jpg" alt="section 036s" border="0"></a>
+<a href="https://ibb.co/jkMRYj5F"><img src="https://i.ibb.co/nMcCyK0S/section-039s.jpg" alt="section 039s" border="0"></a>
+<a href="https://ibb.co/0VhFn6xP"><img src="https://i.ibb.co/Vp2QLzsX/section-042s.jpg" alt="section 042s" border="0"></a>
+<a href="https://ibb.co/Fk0hnxHX"><img src="https://i.ibb.co/zW7mNn6F/section-045s.jpg" alt="section 045s" border="0"></a>
+<a href="https://ibb.co/BVqkRRxH"><img src="https://i.ibb.co/fY4J775V/section-051s.jpg" alt="section 051s" border="0"></a>
+<a href="https://ibb.co/GQRzLD16"><img src="https://i.ibb.co/gZJkp8X2/section-048s.jpg" alt="section 048s" border="0"></a>
+<a href="https://ibb.co/KxqM4XFj"><img src="https://i.ibb.co/s9w0x2yv/section-054s.jpg" alt="section 054s" border="0"></a>
+<a href="https://ibb.co/4RX6cFFY"><img src="https://i.ibb.co/WvMbQHHP/section-060s.jpg" alt="section 060s" border="0"></a>
+<a href="https://ibb.co/35MQxmxQ"><img src="https://i.ibb.co/20sHz3zH/section-063s.jpg" alt="section 063s" border="0"></a>
+<a href="https://ibb.co/3yYFD5Yp"><img src="https://i.ibb.co/qMFgtLFN/section-066s.jpg" alt="section 066s" border="0"></a>
+<a href="https://ibb.co/MyW8BGtn"><img src="https://i.ibb.co/HL1Nhxb7/section-072s.jpg" alt="section 072s" border="0"></a>
+<a href="https://ibb.co/Z6QqQ50G"><img src="https://i.ibb.co/N60c05Mt/section-075s.jpg" alt="section 075s" border="0"></a>
+<a href="https://ibb.co/rKrG7NVP"><img src="https://i.ibb.co/2047nHT2/section-078s.jpg" alt="section 078s" border="0"></a>
+<a href="https://ibb.co/QFfWDWdf"><img src="https://i.ibb.co/sv2TWTH2/section-081s.jpg" alt="section 081s" border="0"></a>
+<a href="https://ibb.co/fYV76xHp"><img src="https://i.ibb.co/GvfjY5R2/section-087s.jpg" alt="section 087s" border="0"></a>
+<a href="https://ibb.co/k2GBPVr9"><img src="https://i.ibb.co/MkgSJyjG/section-090s.jpg" alt="section 090s" border="0"></a>
+<a href="https://ibb.co/zHr5w65m"><img src="https://i.ibb.co/k6xyFmyG/section-093s.jpg" alt="section 093s" border="0"></a>
+<a href="https://ibb.co/wmqRJbR"><img src="https://i.ibb.co/sY425D2/section-096s.jpg" alt="section 096s" border="0"></a>
+<a href="https://ibb.co/Nn3PBqnK"><img src="https://i.ibb.co/n80vJy8j/section-099s.jpg" alt="section 099s" border="0"></a>
+<a href="https://ibb.co/pBMc2dkg"><img src="https://i.ibb.co/q3cKBp2z/section-105s.jpg" alt="section 105s" border="0"></a>
+<a href="https://ibb.co/3YpSr9Cr"><img src="https://i.ibb.co/cX62gSrg/section-108s.jpg" alt="section 108s" border="0"></a>
+<a href="https://ibb.co/N6JSSLyB"><img src="https://i.ibb.co/vxTYYJjn/section-111s.jpg" alt="section 111s" border="0"></a>
+<a href="https://ibb.co/N2B2KpVm"><img src="https://i.ibb.co/4RrRpMmY/section-114s.jpg" alt="section 114s" border="0"></a>
+<a href="https://ibb.co/KnzxQkt"><img src="https://i.ibb.co/s7J9DGT/section-117s.jpg" alt="section 117s" border="0"></a>
+<a href="https://ibb.co/MDZvS70Q"><img src="https://i.ibb.co/kg57BXCv/section-120s.jpg" alt="section 120s" border="0"></a>
+<a href="https://ibb.co/rfLJBGhd"><img src="https://i.ibb.co/QjqGWFVD/section-123s.jpg" alt="section 123s" border="0"></a>
+<a href="https://ibb.co/8gLCB434"><img src="https://i.ibb.co/B25pPKDK/section-129s.jpg" alt="section 129s" border="0"></a>
+<a href="https://ibb.co/hFDP4L4M"><img src="https://i.ibb.co/1G8DP7Pn/section-132s.jpg" alt="section 132s" border="0"></a>
+<a href="https://ibb.co/bjPYvPzB"><img src="https://i.ibb.co/V0tbCt2S/section-135s.jpg" alt="section 135s" border="0"></a>
+<a href="https://ibb.co/Kjk2PGw4"><img src="https://i.ibb.co/Z6PBjJm4/section-141s.jpg" alt="section 141s" border="0"></a>
+<a href="https://ibb.co/Q3zD956M"><img src="https://i.ibb.co/Jw03nhzH/section-153s.jpg" alt="section 153s" border="0"></a>

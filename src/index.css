@@ -1,0 +1,223 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  --typo-hero-h1: clamp(2rem, 1.35rem + 2.4vw, 3.5rem); /* 32px -> 56px */
+  --typo-hero-desc: clamp(0.9375rem, 0.875rem + 0.35vw, 1.125rem); /* 15px -> 18px */
+  --typo-eyebrow: clamp(0.75rem, 0.72rem + 0.12vw, 0.875rem); /* 12px -> 14px */
+  --typo-h2: clamp(1.625rem, 1.25rem + 1.55vw, 2.5rem); /* 26px -> 40px */
+  --typo-h3: clamp(1.3125rem, 1.12rem + 0.75vw, 1.875rem); /* 21px -> 30px */
+  --typo-h4: clamp(1.125rem, 1.05rem + 0.35vw, 1.5rem); /* 18px -> 24px */
+  --typo-card-title: clamp(1.0625rem, 1rem + 0.25vw, 1.25rem); /* 17px -> 20px */
+  --typo-body: clamp(0.875rem, 0.85rem + 0.15vw, 1rem); /* 14px -> 16px */
+  --typo-secondary: clamp(0.875rem, 0.84rem + 0.1vw, 0.9375rem); /* 14px -> 15px */
+  --typo-nav: clamp(0.875rem, 0.85rem + 0.08vw, 0.9375rem); /* 14px -> 15px */
+  --typo-btn: clamp(0.875rem, 0.85rem + 0.12vw, 1rem); /* 14px -> 16px */
+  --typo-label: 0.8125rem; /* 13px */
+  --typo-caption: 0.75rem; /* 12px */
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.65;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  h1 {
+    font-size: var(--typo-hero-h1);
+    line-height: 1.15;
+    font-weight: 800;
+  }
+
+  h2 {
+    font-size: var(--typo-h2);
+    line-height: 1.2;
+    font-weight: 700;
+  }
+
+  h3 {
+    font-size: var(--typo-h3);
+    line-height: 1.25;
+    font-weight: 700;
+  }
+
+  h4 {
+    font-size: var(--typo-h4);
+    line-height: 1.3;
+    font-weight: 600;
+  }
+
+  p {
+    line-height: 1.65;
+  }
+
+  button,
+  input,
+  select,
+  textarea,
+  label,
+  table,
+  th,
+  td,
+  a {
+    font-family: var(--font-sans);
+  }
+}
+
+/* Reusable semantic typography utilities */
+.typo-hero-h1 {
+  font-family: var(--font-heading);
+  font-size: var(--typo-hero-h1);
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.typo-hero-desc {
+  font-family: var(--font-sans);
+  font-size: var(--typo-hero-desc);
+  line-height: 1.68;
+  font-weight: 400;
+}
+
+.typo-eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--typo-eyebrow);
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.typo-h2 {
+  font-family: var(--font-heading);
+  font-size: var(--typo-h2);
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.typo-h3 {
+  font-family: var(--font-heading);
+  font-size: var(--typo-h3);
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.typo-h4 {
+  font-family: var(--font-heading);
+  font-size: var(--typo-h4);
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+.typo-card-title {
+  font-family: var(--font-heading);
+  font-size: var(--typo-card-title);
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+.typo-body {
+  font-family: var(--font-sans);
+  font-size: var(--typo-body);
+  line-height: 1.65;
+  font-weight: 400;
+}
+
+.typo-secondary {
+  font-family: var(--font-sans);
+  font-size: var(--typo-secondary);
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.typo-nav {
+  font-family: var(--font-sans);
+  font-size: var(--typo-nav);
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.typo-btn {
+  font-family: var(--font-sans);
+  font-size: var(--typo-btn);
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+.typo-label {
+  font-family: var(--font-sans);
+  font-size: var(--typo-label);
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.typo-caption {
+  font-family: var(--font-sans);
+  font-size: var(--typo-caption);
+  line-height: 1.45;
+  font-weight: 500;
+}
+
+.tabular-nums {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Global interactive hover effect for all images across the website, excluding hero & protected branding */
+img:not(.hero-img):not([data-hero="true"]):not([data-protected="true"]) {
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), filter 0.45s ease, box-shadow 0.45s ease;
+  cursor: pointer;
+}
+
+img:not(.hero-img):not([data-hero="true"]):not([data-protected="true"]):hover {
+  transform: scale(1.04);
+}
+
+/* Floating animated yellow stroke line */
+@keyframes strokeFloat {
+  0% {
+    transform: translateX(-100%);
+  }
+  50% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-stroke-float {
+  animation: strokeFloat 2.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.stroke-container:hover .animate-stroke-float {
+  animation-duration: 1.2s;
+  filter: drop-shadow(0 0 8px rgba(250, 204, 21, 0.9));
+}
