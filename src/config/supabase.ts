@@ -10,6 +10,7 @@
 export function normalizeSupabaseUrl(raw: string): string {
   return raw
     .trim()
+    .replace(/^http:\/\//i, 'https://')
     .replace(/\/rest\/v1\/?$/i, '')
     .replace(/\/+$/, '');
 }
